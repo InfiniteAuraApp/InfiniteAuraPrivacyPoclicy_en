@@ -1,0 +1,1079 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Privacy Policy — Infinite Aura</title>
+
+  <!-- App / Site Icon (Infinite Aura) -->
+  <link rel="apple-touch-icon" sizes="180x180" href="https://infiniteauraapp.github.io/InfiniteAuraPrivacyPoclicy_en/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://infiniteauraapp.github.io/InfiniteAuraPrivacyPoclicy_en/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="https://infiniteauraapp.github.io/InfiniteAuraPrivacyPoclicy_en/favicon-16x16.png">
+  <link rel="shortcut icon" href="https://infiniteauraapp.github.io/InfiniteAuraPrivacyPoclicy_en/favicon.ico">
+
+  <meta name="theme-color" content="#0b0c10">
+  <meta name="msapplication-TileColor" content="#0b0c10">
+
+  <style>
+    :root{
+      --bg: #0b0c10;
+      --surface: rgba(255,255,255,.05);
+      --surface2: rgba(255,255,255,.08);
+      --text: rgba(255,255,255,.93);
+      --muted: rgba(255,255,255,.72);
+      --border: rgba(255,255,255,.12);
+      --accent: #7c5cff;
+      --accent2: #25d366;
+      --shadow: 0 16px 40px rgba(0,0,0,.35);
+      --radius: 18px;
+      --max: 1120px;
+
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji";
+
+      --pad: clamp(14px, 1.6vw, 22px);
+      --gap: clamp(12px, 1.4vw, 18px);
+    }
+
+    @media (prefers-color-scheme: light){
+      :root{
+        --bg: #f6f7fb;
+        --surface: rgba(0,0,0,.045);
+        --surface2: rgba(0,0,0,.065);
+        --text: rgba(0,0,0,.92);
+        --muted: rgba(0,0,0,.64);
+        --border: rgba(0,0,0,.12);
+        --shadow: 0 14px 34px rgba(0,0,0,.12);
+      }
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    html{ scroll-behavior:smooth; }
+
+    body{
+      margin:0;
+      font-family: var(--sans);
+      color: var(--text);
+      line-height: 1.9;
+      background:
+        radial-gradient(900px 650px at 15% -10%, rgba(124,92,255,.30), transparent 60%),
+        radial-gradient(800px 600px at 100% 10%, rgba(37,211,102,.16), transparent 60%),
+        var(--bg);
+    }
+
+    a{ color: var(--accent); text-decoration:none; }
+    a:hover{ text-decoration:underline; }
+
+    /* Accessibility */
+    :focus-visible{
+      outline: 3px solid rgba(124,92,255,.55);
+      outline-offset: 3px;
+      border-radius: 12px;
+    }
+
+    .skip{
+      position:absolute;
+      top:-60px;
+      left:16px;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      padding:10px 12px;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      transition: top .2s ease;
+      z-index: 50;
+    }
+    .skip:focus{ top: 14px; }
+
+    .wrap{
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 24px 16px 70px;
+    }
+
+    header.hero{
+      border: 1px solid var(--border);
+      border-radius: calc(var(--radius) + 8px);
+      background:
+        linear-gradient(135deg, rgba(124,92,255,.22), rgba(255,255,255,.03));
+      box-shadow: var(--shadow);
+      padding: calc(var(--pad) + 6px);
+      position: relative;
+      overflow: hidden;
+    }
+    header.hero::after{
+      content:"";
+      position:absolute;
+      inset:-60px -70px auto auto;
+      width: 240px;
+      height: 240px;
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.26), transparent 55%);
+      transform: rotate(18deg);
+      pointer-events:none;
+      filter: blur(.2px);
+    }
+
+    .brand{
+      display:flex;
+      gap: 14px;
+      align-items:flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .brand h1{
+      margin: 0;
+      font-size: clamp(22px, 2.6vw, 36px);
+      letter-spacing: .2px;
+      line-height: 1.25;
+    }
+
+    .meta{
+      display:flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items:center;
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .pill{
+      display:inline-flex;
+      gap: 8px;
+      align-items:center;
+      padding: 7px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: rgba(255,255,255,.03);
+      white-space: nowrap;
+      backdrop-filter: blur(8px);
+    }
+
+    .btnRow{
+      display:flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items:center;
+      margin-top: 4px;
+    }
+
+    button{
+      font-family: inherit;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      color: var(--text);
+      padding: 10px 12px;
+      border-radius: 14px;
+      cursor: pointer;
+      transition: transform .12s ease, background .12s ease, border-color .12s ease;
+      backdrop-filter: blur(8px);
+    }
+    button:hover{
+      background: rgba(255,255,255,.08);
+      border-color: rgba(255,255,255,.18);
+      transform: translateY(-1px);
+    }
+    button:active{ transform: translateY(0); }
+
+    .muted{ color: var(--muted); }
+    .small{ font-size: 13px; color: var(--muted); }
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: var(--gap);
+      margin-top: var(--gap);
+      align-items:start;
+    }
+    @media (min-width: 980px){
+      .grid{ grid-template-columns: 360px 1fr; }
+    }
+
+    .card{
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      backdrop-filter: blur(10px);
+    }
+
+    .card-h{
+      padding: 14px 14px 12px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(255,255,255,.02);
+      display:flex;
+      align-items:center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .card-h h2{
+      margin: 0;
+      font-size: 16px;
+      color: var(--text);
+      letter-spacing: .2px;
+    }
+
+    .card-b{ padding: 14px; }
+
+    /* TOC */
+    .tocWrap{
+      position: relative;
+    }
+
+    @media (min-width: 980px){
+      .tocWrap{
+        position: sticky;
+        top: 18px;
+        max-height: calc(100vh - 36px);
+        overflow: auto;
+        scrollbar-width: thin;
+      }
+    }
+
+    .toc a{
+      display:flex;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      color: var(--text);
+      border: 1px solid transparent;
+      transition: background .12s ease, border-color .12s ease, transform .12s ease;
+    }
+    .toc a:hover{
+      background: var(--surface2);
+      border-color: var(--border);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+    .toc a.active{
+      background: rgba(124,92,255,.16);
+      border-color: rgba(124,92,255,.35);
+      box-shadow: 0 0 0 4px rgba(124,92,255,.10) inset;
+    }
+
+    /* Content */
+    main article{
+      padding: 16px;
+    }
+
+    /* Readability: max text width inside article */
+    .prose{
+      max-width: 78ch;
+      margin-inline: auto;
+      padding-bottom: 4px;
+    }
+
+    /* ========== Policy Accordion Sections ========== */
+    details.policy-sec{
+      padding: 10px 0;
+      border-bottom: 1px dashed var(--border);
+      scroll-margin-top: 96px;
+    }
+
+    details.policy-sec:last-child{
+      border-bottom: none;
+      padding-bottom: 6px;
+    }
+
+    details.policy-sec > summary{
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+
+      padding: 12px 12px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      transition: background .12s ease, transform .12s ease, border-color .12s ease;
+    }
+
+    details.policy-sec > summary:hover{
+      background: var(--surface2);
+      border-color: rgba(255,255,255,.18);
+      transform: translateY(-1px);
+    }
+
+    details.policy-sec > summary::-webkit-details-marker{ display:none; }
+
+    details.policy-sec > summary .title{
+      font-size: clamp(18px, 1.5vw, 20px);
+      font-weight: 800;
+      line-height: 1.35;
+      letter-spacing: .15px;
+      margin: 0;
+    }
+
+    details.policy-sec > summary::after{
+      content: "▾";
+      font-size: 18px;
+      opacity: .8;
+      transform: translateY(-1px);
+      transition: transform .14s ease;
+    }
+
+    details.policy-sec[open] > summary{
+      background: rgba(124,92,255,.10);
+      border-color: rgba(124,92,255,.35);
+      box-shadow: 0 0 0 4px rgba(124,92,255,.10) inset;
+      transform: none;
+    }
+
+    details.policy-sec[open] > summary::after{
+      transform: rotate(180deg);
+    }
+
+    details.policy-sec .sec-body{
+      padding: 12px 4px 6px;
+    }
+
+    h3{
+      margin: 0 0 10px;
+      font-size: clamp(18px, 1.5vw, 20px);
+      line-height: 1.35;
+      letter-spacing: .15px;
+    }
+
+    p{ margin: 0 0 10px; }
+
+    ul,ol{
+      margin: 10px 0;
+      padding: 0 0 0 18px;
+    }
+    li{ margin: 8px 0; }
+
+    code{
+      font-family: var(--mono);
+      font-size: 0.92em;
+      padding: 2px 6px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      direction: ltr;
+      unicode-bidi: plaintext;
+    }
+
+    .callout{
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      border-radius: 16px;
+      padding: 12px 14px;
+      margin: 12px 0;
+    }
+    .callout strong{ display:block; margin-bottom: 6px; }
+
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap: 8px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      color: var(--muted);
+      font-size: 13px;
+      margin: 4px 6px 4px 0;
+      white-space: nowrap;
+    }
+    .badge i{
+      width: 10px; height: 10px; border-radius: 999px; display:inline-block;
+      background: var(--accent);
+      box-shadow: 0 0 0 4px rgba(124,92,255,.16);
+    }
+    .badge.ok i{ background: #25d366; box-shadow: 0 0 0 4px rgba(37,211,102,.15); }
+    .badge.warn i{ background: #ffb020; box-shadow: 0 0 0 4px rgba(255,176,32,.15); }
+    .badge.bad i{ background: #ff4d4f; box-shadow: 0 0 0 4px rgba(255,77,79,.15); }
+
+    /* Inner details only (not policy sections) */
+    .prose details:not(.policy-sec){
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: rgba(255,255,255,.03);
+      padding: 10px 12px;
+      margin: 12px 0;
+    }
+    .prose details[open]:not(.policy-sec){
+      background: rgba(255,255,255,.04);
+    }
+    .prose details:not(.policy-sec) > summary{
+      cursor:pointer;
+      font-weight: 700;
+      color: var(--text);
+      list-style: none;
+    }
+    .prose details:not(.policy-sec) > summary::-webkit-details-marker{ display:none; }
+
+    .hr{
+      height: 1px;
+      background: var(--border);
+      margin: 12px 0;
+    }
+
+    .footer{
+      margin-top: var(--gap);
+      padding: 16px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.03);
+      color: var(--muted);
+      font-size: 14px;
+      backdrop-filter: blur(10px);
+    }
+
+    /* Mobile TOC (optional collapsible wrapper) */
+    .tocMobile{
+      display:none;
+    }
+    @media (max-width: 979px){
+      .tocMobile{ display:block; margin-top: var(--gap); }
+      .tocDesktop{ display:none; }
+      main article{ padding: 14px; }
+    }
+
+    /* Print */
+    @media print{
+      body{ background:#fff; color:#000; }
+      .card, header.hero, .footer{ box-shadow:none; }
+      a{ color:#000; text-decoration: underline; }
+      .btnRow, .skip{ display:none; }
+      .tocDesktop{ display:none; }
+      .tocMobile{ display:none; }
+      .prose{ max-width: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce){
+      html{ scroll-behavior:auto; }
+      button, .toc a{ transition:none; }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <div class="wrap">
+    <header class="hero">
+      <div class="brand">
+        <div>
+          <h1>Privacy Policy — Infinite Aura</h1>
+          <div class="meta">
+            <span class="pill">Last updated: <strong id="lastUpdated">December 25, 2025</strong></span>
+          </div>
+        </div>
+
+        <div class="btnRow">
+          <button type="button" onclick="window.print()">Print / Save as PDF</button>
+          <button type="button" onclick="toggleAll(true)">Open all sections</button>
+          <button type="button" onclick="toggleAll(false)">Close all sections</button>
+        </div>
+      </div>
+
+      <p class="muted" style="margin-top:12px">
+        This policy explains how the <strong>Infinite Aura</strong> app collects, uses, and protects your data.
+        It is designed to be clear and understandable, and — as much as possible — aligned with the requirements of
+        Jordan’s Personal Data Protection Law No. 24 of 2023 (in force as of March 17, 2024).
+      </p>
+    </header>
+
+    <!-- Mobile TOC -->
+    <details class="card tocMobile">
+      <summary class="card-h" style="user-select:none">
+        <h2 style="margin:0; font-size:16px">Quick Table of Contents</h2>
+        <span class="small">Tap to open</span>
+      </summary>
+      <div class="card-b toc" id="tocMobile">
+        <a href="#s1">1) Who we are and who is the “Data Controller”?</a>
+        <a href="#s2">2) Scope of this policy and key definitions</a>
+        <a href="#s3">3) Data we collect (in detail)</a>
+        <a href="#s3a">3-A) Center verification & compliance documents</a>
+        <a href="#s4">4) Why do we process your data? (purposes)</a>
+        <a href="#s5">5) Legal basis for processing (Jordan)</a>
+        <a href="#s6">6) Sensitive data and children’s data</a>
+        <a href="#s7">7) Encryption & security (E2EE)</a>
+        <a href="#s8">8) Data sharing & who can access it?</a>
+        <a href="#s8a">8-A) Service providers (processors) & data sharing</a>
+        <a href="#s9">9) Notifications, FCM, and communications</a>
+        <a href="#s10">10) Location & Google Maps</a>
+        <a href="#s11">11) Data retention & deletion</a>
+        <a href="#s12">12) Your rights under Jordanian law</a>
+        <a href="#s13">13) International data transfers (outside Jordan)</a>
+        <a href="#s13a">13-A) Users outside Jordan (international scope)</a>
+        <a href="#s14">14) How to contact us (complaints & requests)</a>
+        <a href="#s15">15) Policy changes</a>
+      </div>
+    </details>
+
+    <div class="grid">
+      <!-- Desktop TOC -->
+      <aside class="card tocDesktop">
+        <div class="card-h">
+          <h2>Quick Table of Contents</h2>
+          <span class="small">Click to jump</span>
+        </div>
+        <div class="card-b toc tocWrap" id="toc">
+          <a href="#s1">1) Who we are and who is the “Data Controller”?</a>
+          <a href="#s2">2) Scope of this policy and key definitions</a>
+          <a href="#s3">3) Data we collect (in detail)</a>
+          <a href="#s3a">3-A) Center verification & compliance documents</a>
+          <a href="#s4">4) Why do we process your data? (purposes)</a>
+          <a href="#s5">5) Legal basis for processing (Jordan)</a>
+          <a href="#s6">6) Sensitive data and children’s data</a>
+          <a href="#s7">7) Encryption & security (E2EE)</a>
+          <a href="#s8">8) Data sharing & who can access it?</a>
+          <a href="#s8a">8-A) Service providers (processors) & data sharing</a>
+          <a href="#s9">9) Notifications, FCM, and communications</a>
+          <a href="#s10">10) Location & Google Maps</a>
+          <a href="#s11">11) Data retention & deletion</a>
+          <a href="#s12">12) Your rights under Jordanian law</a>
+          <a href="#s13">13) International data transfers (outside Jordan)</a>
+          <a href="#s13a">13-A) Users outside Jordan (international scope)</a>
+          <a href="#s14">14) How to contact us (complaints & requests)</a>
+          <a href="#s15">15) Policy changes</a>
+        </div>
+      </aside>
+
+      <!-- CONTENT -->
+      <main class="card" id="content">
+        <div class="card-h">
+          <h2>Policy Text</h2>
+        </div>
+
+        <article>
+          <div class="prose">
+
+<!-- ===================== POLICY SECTIONS (Accordion) ===================== -->
+<details class="policy-sec" id="s1">
+  <summary><span class="title">1) Who we are and who is the “Data Controller”?</span></summary>
+  <div class="sec-body">
+    <p>
+      <strong>Infinite Aura</strong> (the “App”) is an intelligent system that supports preliminary autism screening and the management
+      of sessions, therapies, bookings, and communication among parties (guardian, center, trainer, administration).
+    </p>
+    <div class="callout">
+      <strong>Data Controller:</strong>
+      <p class="muted" style="margin:0">
+        <strong>Infinite Aura</strong><br/>
+        Address: <strong>Jordan — Aqaba Governorate</strong><br/>
+        Privacy email: <strong>app.asd.cure@gmail.com</strong><br/>
+        Phone/WhatsApp: <strong style="direction: ltr; text-align: left;">+962 77 735 2268</strong>
+      </p>
+    </div>
+  </div>
+</details>
+
+<details class="policy-sec" id="s2">
+  <summary><span class="title">2) Scope of this policy and key definitions</span></summary>
+  <div class="sec-body">
+    <p>This policy applies to:</p>
+    <ul>
+      <li>The Infinite Aura mobile app (Android/iOS) and any related interfaces.</li>
+      <li>Data created inside the app or sent to us through support.</li>
+    </ul>
+
+    <details>
+      <summary>Quick definitions</summary>
+      <div class="hr"></div>
+      <ul>
+        <li><strong>Personal data:</strong> Any information that identifies a natural person directly or indirectly (e.g., name, email, location…).</li>
+        <li><strong>Sensitive data:</strong> Includes health/physical or mental condition data, biometric data, etc.</li>
+        <li><strong>User:</strong> Guardian / Center / Trainer / Admin / Sub-admin.</li>
+        <li><strong>Individual:</strong> The child/person for whom sessions and results are recorded in the app.</li>
+      </ul>
+    </details>
+  </div>
+</details>
+
+<details class="policy-sec" id="s3">
+  <summary><span class="title">3) Data we collect</span></summary>
+  <div class="sec-body">
+    <p><span class="badge"><i></i>User account</span></p>
+    <ul>
+      <li><strong>Sign-up / sign-in data:</strong> Email, password (managed via Firebase Auth), and/or email OTP verification.</li>
+      <li><strong>Optional contact data:</strong> Phone number (for SMS verification), country/country code, preferred language.</li>
+      <li><strong>Role & permissions:</strong> Guardian / Center / Trainer / Admin / Sub-admin.</li>
+    </ul>
+
+    <p><span class="badge warn"><i></i>Individual profile (child/person)</span></p>
+    <ul>
+      <li>First name and last name, gender, date of birth (optional depending on use), notes.</li>
+      <li>Individual profile photo (optional) uploaded to cloud storage.</li>
+      <li>Guardian data inside the individual profile (optional): name / relationship / email.</li>
+      <li>Scheduling data: next session time and reminder before it (when using reminders).</li>
+    </ul>
+
+    <p><span class="badge bad"><i></i>Sessions and “screening/follow-up” results</span></p>
+    <ul>
+      <li>Session photo (used for on-device analysis, then uploaded <strong>encrypted</strong> to storage).</li>
+      <li>Questionnaire/activity answers stored <strong>encrypted</strong> in the database.</li>
+      <li>Scores/indicators (e.g., photo_score / questionnaire_score / combined_score…)</li>
+    </ul>
+
+    <p><span class="badge"><i></i>Bookings and communication with centers</span></p>
+    <ul>
+      <li>Booking request: guardian name, email, message text, preferred time, and final appointment time on approval/reschedule.</li>
+      <li>Request status: pending / approved / rejected / rescheduled and the rejection reason when applicable.</li>
+    </ul>
+
+    <p><span class="badge"><i></i>Notifications</span></p>
+    <ul>
+      <li>Firebase Cloud Messaging (FCM) device tokens to deliver notifications.</li>
+      <li>In-app notification log (title/body/time/deep-link) if enabled.</li>
+    </ul>
+
+    <p><span class="badge"><i></i>Public center data (Centers Directory)</span></p>
+    <ul>
+      <li>Center description, address, working days/hours, phone number, website link, and Google Maps link.</li>
+      <li>This data appears publicly in the “Centers Directory” when the center chooses to publish.</li>
+    </ul>
+
+    <details>
+      <summary>Do we collect “device data”, “analytics”, or “ads”?</summary>
+      <div class="hr"></div>
+      <p class="muted">
+        We do not target ads in the app by default, and we do not sell your data. Operating systems/app stores may collect
+        standard technical data (such as device type/OS version) for security and operational purposes.
+      </p>
+    </details>
+  </div>
+</details>
+
+<details class="policy-sec" id="s3a">
+  <summary><span class="title">3-A) Center verification & compliance documents</span></summary>
+  <div class="sec-body">
+    <p>
+      When registering a “Center” account or when re-verification is requested, we may ask the center to upload documents
+      that prove the center’s identity/license for verification and compliance purposes (e.g., license/registration/official documents,
+      depending on the case).
+    </p>
+
+    <div class="callout">
+      <strong>What may this type of data include?</strong>
+      <ul class="muted" style="margin:0; padding-left:18px">
+        <li>Images/files of official documents uploaded by the center for verification.</li>
+        <li>Operational metadata related to the document (file name, type, size, upload time, and verification status).</li>
+      </ul>
+    </div>
+
+    <div class="callout">
+      <strong>Who can access it?</strong>
+      <p class="muted" style="margin:0">
+        Access is restricted to the center account itself and authorized administrative accounts within the system
+        (such as admin/sub-admin according to permissions) for review and verification decisions.
+      </p>
+    </div>
+
+    <p class="muted">
+      We retain verification documents as long as needed for verification or compliance. They may be deleted or replaced after approval,
+      upon re-upload, or upon account deletion, subject to any legal retention obligations (if any).
+    </p>
+  </div>
+</details>
+
+<details class="policy-sec" id="s4">
+  <summary><span class="title">4) Why do we process your data? (purposes)</span></summary>
+  <div class="sec-body">
+    <ul>
+      <li>Create accounts, sign-in, and verification (email/OTP/phone).</li>
+      <li>Manage individual profiles, sessions, results, and track progress over time.</li>
+      <li>Send operational notifications: session reminder, booking status updates, individual sharing, etc.</li>
+      <li>Enable the Centers Directory, bookings, and direct communication.</li>
+      <li>Protect against abuse, investigate crashes, and improve performance.</li>
+      <li>Comply with legal/regulatory requirements when necessary.</li>
+    </ul>
+  </div>
+</details>
+
+<details class="policy-sec" id="s5">
+  <summary><span class="title">5) Legal basis for processing (Jordan)</span></summary>
+  <div class="sec-body">
+    <p>
+      Under Jordan’s Personal Data Protection Law No. 24 of 2023, processing is primarily based on
+      <strong>prior consent</strong> from the data subject, unless the law allows specific exceptions.
+    </p>
+    <div class="callout">
+      <strong>How we apply this in practice inside the app:</strong>
+      <ul class="muted" style="margin:0; padding-left:18px">
+        <li>You provide data voluntarily (create account / add an individual / upload a photo / send a booking request).</li>
+        <li>System permissions (camera/location/notifications) only work after your device-level consent.</li>
+        <li>You can withdraw consent by disabling permissions or requesting deletion (see “Rights”).</li>
+      </ul>
+    </div>
+  </div>
+</details>
+
+<details class="policy-sec" id="s6">
+  <summary><span class="title">6) Sensitive data and children’s data</span></summary>
+  <div class="sec-body">
+    <p>
+      The app processes data that may be considered “sensitive” because it relates to health/mental condition and may involve
+      biometric data (such as a facial image used for on-device analysis).
+    </p>
+    <p class="muted">
+      Use of the app to add a child/minor’s data should be done by a legal guardian/parent or with their consent.
+      We do not aim to collect data directly from children without guardian oversight.
+    </p>
+
+    <details open>
+      <summary>Our commitments regarding children / those without legal capacity</summary>
+      <div class="hr"></div>
+      <ul>
+        <li>We assume the guardian is the one creating the profile and consenting to entering the child’s data in the app.</li>
+        <li>We restrict sharing of the child’s profile and results to linked parties in the app (guardian/center/trainer) under clear permissions.</li>
+        <li>The guardian can request access/edit/delete at any time.</li>
+      </ul>
+    </details>
+  </div>
+</details>
+
+<details class="policy-sec" id="s7">
+  <summary><span class="title">7) Encryption & security (E2EE)</span></summary>
+  <div class="sec-body">
+    <p>
+      Some content in Infinite Aura is highly sensitive (session photo and questionnaire answers).
+      Therefore, we apply <strong>End-to-End Encryption (E2EE)</strong> to these specific parts:
+    </p>
+
+    <div class="callout">
+      <strong>How encryption works in the app (clear technical summary):</strong>
+      <ul class="muted" style="margin:0; padding-left:18px">
+        <li>A <strong>unique data key per session</strong> is generated (32 bytes).</li>
+        <li>We encrypt “questionnaire answers” and the “session photo” on your device before upload, using AES-GCM.</li>
+        <li>The session key is “wrapped” per authorized recipient (guardian/trainer/center…) and stored in <code>session.e2ee.wrapped_keys</code>.</li>
+        <li>If a recipient does not yet have keys available, they are listed in <code>pending_uids</code> to complete wrapping later.</li>
+      </ul>
+    </div>
+
+    <p class="muted">
+      This design means cloud storage and the database keep <strong>encrypted data</strong>, and decryption happens on devices
+      that hold the correct keys and within the app’s role-based permissions.
+    </p>
+
+    <details>
+      <summary>Do we store anything related to keys?</summary>
+      <div class="hr"></div>
+      <p class="muted">
+        To ensure continued access to encrypted data across devices (depending on account settings), the system keeps <strong>encrypted</strong>
+        materials/backups related to encryption keys within the user account. This data is only used to enable encryption features in the app
+        (such as recovery/sync) under access controls and permissions.
+      </p>
+    </details>
+
+    <details>
+      <summary>What about the child’s “face photo”? Do we store it?</summary>
+      <div class="hr"></div>
+      <p class="muted">
+        The app analyzes the image on the device to extract indicators (such as smile/face direction) and convert them into a “score”.
+        Then — if you choose to save the session — the image is uploaded as part of the session data <strong>encrypted</strong> (not public).
+      </p>
+    </details>
+
+    <p>
+      <span class="badge ok"><i></i>Additional security measures</span>
+      <span class="badge"><i></i>Role-based access controls</span>
+      <span class="badge"><i></i>Access rules (Firestore/Storage Rules)</span>
+    </p>
+  </div>
+</details>
+
+<details class="policy-sec" id="s8">
+  <summary><span class="title">8) Data sharing & who can access it?</span></summary>
+  <div class="sec-body">
+    <p>The app has multiple roles. Access depends on role and linking/sharing:</p>
+    <ul>
+      <li><strong>Guardian:</strong> Manages linked individuals and submits booking requests to centers.</li>
+      <li><strong>Center:</strong> Manages center individuals and their sessions, receives booking requests, and approves/rejects/reschedules.</li>
+      <li><strong>Trainer:</strong> Accesses linked individuals within scope and runs sessions based on permissions.</li>
+      <li><strong>Admin/Sub-admin:</strong> Administrative permissions (with constraints such as country limitation for sub-admin, per the app).</li>
+    </ul>
+
+    <div class="callout">
+      <strong>When do we share your data with a third party?</strong>
+      <p class="muted" style="margin:0">
+        Generally, we do not share your data outside the app ecosystem except to provide the service (hosting/notifications),
+        when you request it (e.g., sharing a profile with a specific center), or when legally required.
+      </p>
+    </div>
+  </div>
+</details>
+
+<details class="policy-sec" id="s8a">
+  <summary><span class="title">8-A) Service providers (processors) & data sharing</span></summary>
+  <div class="sec-body">
+    <p>
+      To provide and operate the app safely, we use service providers (processors) that process limited data on our behalf,
+      under our instructions and for operational purposes only.
+    </p>
+
+    <div class="callout">
+      <strong>Service providers used:</strong>
+      <ul class="muted" style="margin:0; padding-left:18px">
+        <li>Google/Firebase services (such as authentication, database, cloud storage, notifications via FCM, and server functions when needed).</li>
+      </ul>
+    </div>
+
+    <p class="muted">
+      We do not sell your data. Data sharing occurs only to provide the service, based on your request inside the app (e.g., sharing with a center),
+      or when legally required.
+    </p>
+  </div>
+</details>
+
+<details class="policy-sec" id="s9">
+  <summary><span class="title">9) Notifications, FCM, and communications</span></summary>
+  <div class="sec-body">
+    <p>
+      To send notifications (such as session reminders or booking status updates), we use Firebase Cloud Messaging (FCM).
+      This requires storing a “device token” linked to your account in the database.
+    </p>
+    <p class="muted">
+      We keep an in-app notification log (title/body/time/deep-link) to show notifications later inside your account.
+    </p>
+    <p class="muted">
+      Some notifications may include operational data needed to open the correct screen in the app (such as a booking request ID or session ID),
+      and we do not use notifications for advertising or ad tracking.
+    </p>
+
+    <details>
+      <summary>How do you stop notifications?</summary>
+      <div class="hr"></div>
+      <ul>
+        <li>From your device settings: disable app notifications.</li>
+        <li>Inside the app: it may request re-binding the token after system settings change.</li>
+      </ul>
+    </details>
+  </div>
+</details>
+
+<details class="policy-sec" id="s10">
+  <summary><span class="title">10) Location & Google Maps</span></summary>
+  <div class="sec-body">
+    <p>
+      The location option is used — if the center chooses — to automatically fill a Google Maps link in the center’s public page.
+      If you grant permission, we obtain coordinates and convert them into a Maps link.
+    </p>
+    <div class="callout">
+      <strong>Important:</strong>
+      <p class="muted" style="margin:0">
+        Publishing a Google Maps link in the center’s public page may reveal coordinates within the link if the center publishes it publicly.
+        You can leave this field empty or provide a general link that does not include precise coordinates.
+      </p>
+    </div>
+  </div>
+</details>
+
+<details class="policy-sec" id="s11">
+  <summary><span class="title">11) Data retention & deletion</span></summary>
+  <div class="sec-body">
+    <ul>
+      <li><strong>User account:</strong> Kept as long as the account remains active or until you request deletion.</li>
+      <li><strong>Individuals and sessions:</strong> Kept as long as needed to track progress or until you request deletion.</li>
+      <li><strong>Bookings:</strong> Kept for operational record purposes, then may be deleted/archived later (per app/admin settings).</li>
+      <li><strong>FCM tokens:</strong> May be removed on logout/device change, or upon your request.</li>
+    </ul>
+
+    <details>
+      <summary>Final deletion: what is deleted immediately vs. what may take time?</summary>
+      <div class="hr"></div>
+      <p class="muted">
+        When you request deletion of an account or specific data, we work to delete it from the database and stored files within system capabilities.
+        Some records may take time for complete removal (e.g., stored files or technical backups, if any) or we may retain minimal records for compliance
+        or to prevent abuse if legally required.
+      </p>
+      <ul class="muted">
+        <li><strong>Account deletion:</strong> Includes disabling/deleting the account data per system procedures.</li>
+        <li><strong>Profile/session deletion:</strong> Includes deleting related records where possible, and may include removing related files from storage.</li>
+        <li><strong>Exceptions:</strong> We may retain a minimal set of records when there is a legal obligation or legitimate security/operational reason.</li>
+      </ul>
+    </details>
+  </div>
+</details>
+
+<details class="policy-sec" id="s12">
+  <summary><span class="title">12) Your rights under Jordanian law</span></summary>
+  <div class="sec-body">
+    <p>
+      Summaries of Jordanian law indicate data subjects may have rights such as: access, withdraw consent, correct/update data,
+      request deletion (“right to be forgotten”), object to processing/profiling, obtain a copy/transfer, and report a data breach.
+    </p>
+    <div class="callout">
+      <strong>How to exercise your rights in Infinite Aura:</strong>
+      <ol class="muted" style="margin:0; padding-left:18px">
+        <li>Email us at: <strong>app.asd.cure@gmail.com</strong> with subject: “Data Rights Request — Infinite Aura”.</li>
+        <li>State the request type: access / edit / delete / transfer / withdraw consent…</li>
+        <li>Include proof of account ownership (e.g., account email or registered phone number) to protect your data.</li>
+        <li>We will respond within a reasonable time depending on the request size/complexity and as required by law.</li>
+      </ol>
+    </div>
+  </div>
+</details>
+
+<details class="policy-sec" id="s13">
+  <summary><span class="title">13) International data transfers (outside Jordan)</span></summary>
+  <div class="sec-body">
+    <p>App data is hosted using cloud services (Firebase/Google Cloud).</p>
+    <details>
+      <summary>What we do to reduce transfer risks</summary>
+      <div class="hr"></div>
+      <ul>
+        <li>We use the minimum amount of data necessary to provide the service.</li>
+        <li>We apply end-to-end encryption for sensitive session content so it remains unreadable even when hosted.</li>
+        <li>We monitor Jordan’s regulatory updates (such as Personal Data Protection Unit regulations).</li>
+      </ul>
+    </details>
+  </div>
+</details>
+
+<details class="policy-sec" id="s13a">
+  <summary><span class="title">13-A) Users outside Jordan (international scope)</span></summary>
+  <div class="sec-body">
+    <p>
+      We are a data controller based in the Hashemite Kingdom of Jordan, and we comply with Jordan’s Personal Data Protection Law.
+      Depending on your place of residence, additional privacy laws may also apply (such as EU laws or other local laws).
+    </p>
+    <p class="muted">
+      If mandatory requirements apply in your jurisdiction regarding privacy rights or processing, we will address them as required
+      and as practically possible given the nature of the service.
+    </p>
+  </div>
+</details>
+
+<details class="policy-sec" id="s14">
+  <summary><span class="title">14) How to contact us (complaints & requests)</span></summary>
+  <div class="sec-body">
+    <div class="callout">
+      <strong>Official contact channels:</strong>
+      <p class="muted" style="margin:0">
+        Privacy email: <strong>app.asd.cure@gmail.com</strong><br/>
+        General support: <strong>app.asd.cure@gmail.com</strong><br/>
+        Address: <strong>Jordan — Aqaba Governorate</strong>
+      </p>
+    </div>
+    <p class="muted">
+      If you have a privacy or security complaint, please include: (account type, issue description, date/time, screenshots if available).
+    </p>
+    <div class="callout">
+      <strong>Data/account deletion requests:</strong>
+      <p class="muted" style="margin:0">
+        To request deletion of an account or specific data, email us at <strong>app.asd.cure@gmail.com</strong> with subject:
+        <strong>Data Deletion Request — Infinite Aura</strong>, and include your account email/registered phone number for verification.
+      </p>
+    </div>
+  </div>
+</details>
+
+<details class="policy-sec" id="s15">
+  <summary><span class="title">15) Policy changes</span></summary>
+  <div class="sec-body">
+    <p>
+      We may update this policy when we add new features (such as analytics, external integrations, or legal changes).
+      When we update, we will change the “Last updated” date at the top of the page, and we may send an in-app notice when necessary.
+    </p>
+  </div>
+</details>
+<!-- ===================== END POLICY SECTIONS ===================== -->
+
+          </div>
+        </article>
+      </main>
+    </div>
+
+    <div class="footer">
+      <strong>Appendix (brief technical transparency):</strong>
+      <p class="muted" style="margin-top:8px">
+        This policy was written to match how Infinite Aura operates (end-to-end encryption for sessions, storage paths, and FCM tokens),
+        and to align with reliable summaries of Jordan’s Personal Data Protection Law No. 24 of 2023 (consent, rights, cross-border transfers).
+      </p>
+      <p class="muted" style="margin:0">
+        © <span id="year"></span> <strong>Infinite Aura</strong>. All rights reserved.
+      </p>
+    </div>
+  </div>
+
+<script>
+  // Dynamic year
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Policy sections only (excluding mobile TOC)
+  const policyDetails = Array.from(document.querySelectorAll("details.policy-sec"));
+
+  // Open/close all sections (policy only)
+  function toggleAll(open){
+    policyDetails.forEach(d => d.open = !!open);
+  }
+
+  // Accordion: opening one closes the others
+  let allowMultipleOpen = false; // temporarily changed when opening/closing all
+  policyDetails.forEach(d => {
+    d.addEventListener("toggle", () => {
+      if (!d.open) return;
+      if (allowMultipleOpen) return;
+      policyDetails.forEach(other => {
+        if (other !== d) other.open = false;
+      });
+    });
+  });
+
+  // When clicking "Open all", temporarily disable accordion behavior
+  const _toggleAll = toggleAll;
+  toggleAll = function(open){
+    allowMultipleOpen = true;
+    _toggleAll(open);
+    setTimeout(() => { allowMultipleOpen = false; }, 0);
+  };
+
+  // Highlight active TOC link
+  const tocLinksDesktop = Array.from(document.querySelectorAll("#toc a"));
+  const tocLinksMobile = Array.from(document.querySelectorAll("#tocMobile a"));
+  const allLinks = [...tocLinksDesktop, ...tocLinksMobile];
+  const linkMap = new Map(allLinks.map(a => [a.getAttribute("href"), a]));
+
+  function setActive(id){
+    allLinks.forEach(a => a.classList.remove("active"));
+    const a = linkMap.get("#" + id);
+    if(a) a.classList.add("active");
+    tocLinksDesktop.forEach(x => { if(x.getAttribute("href")==="#" + id) x.classList.add("active"); });
+    tocLinksMobile.forEach(x => { if(x.getAttribute("href")==="#" + id) x.classList.add("active"); });
+  }
+
+  // If a TOC link is clicked: open the section before scrolling
+  allLinks.forEach(a => {
+    a.addEventListener("click", () => {
+      const href = a.getAttribute("href");
+      if(!href || !href.startsWith("#")) return;
+      const id = href.slice(1);
+      const target = document.getElementById(id);
+      if(target && target.matches("details.policy-sec")){
+        target.open = true;
+      }
+    });
+  });
+
+  // Observer on details instead of section
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting) return;
+      setActive(e.target.id);
+    });
+  }, { rootMargin: "-45% 0px -50% 0px", threshold: 0.01 });
+
+  policyDetails.forEach(d => observer.observe(d));
+
+  // Close mobile TOC after click
+  document.querySelectorAll("#tocMobile a").forEach(a=>{
+    a.addEventListener("click", ()=>{
+      const details = document.querySelector("details.tocMobile");
+      if(details) details.open = false;
+    });
+  });
+</script>
+
+</body>
+</html>
