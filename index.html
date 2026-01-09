@@ -262,7 +262,7 @@
       padding: 16px;
     }
 
-    /* Readability: max text width inside article */
+    /* Readability: limit line length in article */
     .prose{
       max-width: 78ch;
       margin-inline: auto;
@@ -392,7 +392,7 @@
     .badge.warn i{ background: #ffb020; box-shadow: 0 0 0 4px rgba(255,176,32,.15); }
     .badge.bad i{ background: #ff4d4f; box-shadow: 0 0 0 4px rgba(255,77,79,.15); }
 
-    /* Inner details only (not policy sections) */
+    /* Inner details (not policy sections) */
     .prose details:not(.policy-sec){
       border: 1px solid var(--border);
       border-radius: 16px;
@@ -428,7 +428,7 @@
       backdrop-filter: blur(10px);
     }
 
-    /* Mobile TOC (optional collapsible wrapper) */
+    /* Mobile TOC */
     .tocMobile{
       display:none;
     }
@@ -465,48 +465,49 @@
         <div>
           <h1>Privacy Policy — Infinite Aura</h1>
           <div class="meta">
-            <span class="pill">Last updated: <strong id="lastUpdated">December 25, 2025</strong></span>
+            <span class="pill">Last updated: <strong id="lastUpdated">25 December 2025</strong></span>
           </div>
         </div>
 
         <div class="btnRow">
-          <button type="button" onclick="window.print()">Print / Save as PDF</button>
+          <button type="button" onclick="window.print()">Print / Save PDF</button>
           <button type="button" onclick="toggleAll(true)">Open all sections</button>
           <button type="button" onclick="toggleAll(false)">Close all sections</button>
         </div>
       </div>
 
       <p class="muted" style="margin-top:12px">
-        This policy explains how the <strong>Infinite Aura</strong> app collects, uses, and protects your data.
-        It is designed to be clear and understandable, and — as much as possible — aligned with the requirements of
-        Jordan’s Personal Data Protection Law No. 24 of 2023 (in force as of March 17, 2024).
+        This policy explains how <strong>Infinite Aura</strong> collects, uses, and protects your data.
+        It is written to be clear and understandable, and is designed — as much as possible — to align with
+        the requirements of Jordan’s Personal Data Protection Law No. 24 of 2023
+        (effective from 17 March 2024).
       </p>
     </header>
 
     <!-- Mobile TOC -->
     <details class="card tocMobile">
       <summary class="card-h" style="user-select:none">
-        <h2 style="margin:0; font-size:16px">Quick Table of Contents</h2>
+        <h2 style="margin:0; font-size:16px">Quick contents</h2>
         <span class="small">Tap to open</span>
       </summary>
       <div class="card-b toc" id="tocMobile">
-        <a href="#s1">1) Who we are and who is the “Data Controller”?</a>
-        <a href="#s2">2) Scope of this policy and key definitions</a>
+        <a href="#s1">1) Who we are & who is the “Data Controller”?</a>
+        <a href="#s2">2) Scope & key definitions</a>
         <a href="#s3">3) Data we collect (in detail)</a>
-        <a href="#s3a">3-A) Center verification & compliance documents</a>
-        <a href="#s4">4) Why do we process your data? (purposes)</a>
-        <a href="#s5">5) Legal basis for processing (Jordan)</a>
-        <a href="#s6">6) Sensitive data and children’s data</a>
+        <a href="#s3a">3-A) Center/trainer verification documents</a>
+        <a href="#s4">4) Why we process your data (purposes)</a>
+        <a href="#s5">5) Legal basis (Jordan)</a>
+        <a href="#s6">6) Sensitive data & children’s data</a>
         <a href="#s7">7) Encryption & security (E2EE)</a>
-        <a href="#s8">8) Data sharing & who can access it?</a>
-        <a href="#s8a">8-A) Service providers (processors) & data sharing</a>
-        <a href="#s9">9) Notifications, FCM, and communications</a>
+        <a href="#s8">8) Data sharing & who can access</a>
+        <a href="#s8a">8-A) Service providers (processors)</a>
+        <a href="#s9">9) Notifications, FCM & communications</a>
         <a href="#s10">10) Location & Google Maps</a>
         <a href="#s11">11) Data retention & deletion</a>
         <a href="#s12">12) Your rights under Jordanian law</a>
-        <a href="#s13">13) International data transfers (outside Jordan)</a>
+        <a href="#s13">13) Transfers outside Jordan</a>
         <a href="#s13a">13-A) Users outside Jordan (international scope)</a>
-        <a href="#s14">14) How to contact us (complaints & requests)</a>
+        <a href="#s14">14) Contact us: requests & complaints</a>
         <a href="#s15">15) Policy changes</a>
       </div>
     </details>
@@ -515,27 +516,27 @@
       <!-- Desktop TOC -->
       <aside class="card tocDesktop">
         <div class="card-h">
-          <h2>Quick Table of Contents</h2>
+          <h2>Quick contents</h2>
           <span class="small">Click to jump</span>
         </div>
         <div class="card-b toc tocWrap" id="toc">
-          <a href="#s1">1) Who we are and who is the “Data Controller”?</a>
-          <a href="#s2">2) Scope of this policy and key definitions</a>
+          <a href="#s1">1) Who we are & who is the “Data Controller”?</a>
+          <a href="#s2">2) Scope & key definitions</a>
           <a href="#s3">3) Data we collect (in detail)</a>
-          <a href="#s3a">3-A) Center verification & compliance documents</a>
-          <a href="#s4">4) Why do we process your data? (purposes)</a>
-          <a href="#s5">5) Legal basis for processing (Jordan)</a>
-          <a href="#s6">6) Sensitive data and children’s data</a>
+          <a href="#s3a">3-A) Center/trainer verification documents</a>
+          <a href="#s4">4) Why we process your data (purposes)</a>
+          <a href="#s5">5) Legal basis (Jordan)</a>
+          <a href="#s6">6) Sensitive data & children’s data</a>
           <a href="#s7">7) Encryption & security (E2EE)</a>
-          <a href="#s8">8) Data sharing & who can access it?</a>
-          <a href="#s8a">8-A) Service providers (processors) & data sharing</a>
-          <a href="#s9">9) Notifications, FCM, and communications</a>
+          <a href="#s8">8) Data sharing & who can access</a>
+          <a href="#s8a">8-A) Service providers (processors)</a>
+          <a href="#s9">9) Notifications, FCM & communications</a>
           <a href="#s10">10) Location & Google Maps</a>
           <a href="#s11">11) Data retention & deletion</a>
           <a href="#s12">12) Your rights under Jordanian law</a>
-          <a href="#s13">13) International data transfers (outside Jordan)</a>
+          <a href="#s13">13) Transfers outside Jordan</a>
           <a href="#s13a">13-A) Users outside Jordan (international scope)</a>
-          <a href="#s14">14) How to contact us (complaints & requests)</a>
+          <a href="#s14">14) Contact us: requests & complaints</a>
           <a href="#s15">15) Policy changes</a>
         </div>
       </aside>
@@ -543,7 +544,7 @@
       <!-- CONTENT -->
       <main class="card" id="content">
         <div class="card-h">
-          <h2>Policy Text</h2>
+          <h2>Policy text</h2>
         </div>
 
         <article>
@@ -551,11 +552,12 @@
 
 <!-- ===================== POLICY SECTIONS (Accordion) ===================== -->
 <details class="policy-sec" id="s1">
-  <summary><span class="title">1) Who we are and who is the “Data Controller”?</span></summary>
+  <summary><span class="title">1) Who we are & who is the “Data Controller”?</span></summary>
   <div class="sec-body">
     <p>
-      <strong>Infinite Aura</strong> (the “App”) is an intelligent system that supports preliminary autism screening and the management
-      of sessions, therapies, bookings, and communication among parties (guardian, center, trainer, administration).
+      <strong>Infinite Aura</strong> (the “App”) is an intelligent system that supports initial autism screening
+      and the management of sessions, therapies, bookings, and communications between parties
+      (guardian, center, trainer, and administration).
     </p>
     <div class="callout">
       <strong>Data Controller:</strong>
@@ -563,18 +565,18 @@
         <strong>Infinite Aura</strong><br/>
         Address: <strong>Jordan — Aqaba Governorate</strong><br/>
         Privacy email: <strong>app.asd.cure@gmail.com</strong><br/>
-        Phone/WhatsApp: <strong style="direction: ltr; text-align: left;">+962 77 735 2268</strong>
+        Phone/WhatsApp: <strong style="direction:ltr; text-align:left;">+962 77 735 2268</strong>
       </p>
     </div>
   </div>
 </details>
 
 <details class="policy-sec" id="s2">
-  <summary><span class="title">2) Scope of this policy and key definitions</span></summary>
+  <summary><span class="title">2) Scope & key definitions</span></summary>
   <div class="sec-body">
     <p>This policy applies to:</p>
     <ul>
-      <li>The Infinite Aura mobile app (Android/iOS) and any related interfaces.</li>
+      <li>The Infinite Aura mobile app (Android) and any associated interfaces.</li>
       <li>Data created inside the app or sent to us through support.</li>
     </ul>
 
@@ -582,110 +584,115 @@
       <summary>Quick definitions</summary>
       <div class="hr"></div>
       <ul>
-        <li><strong>Personal data:</strong> Any information that identifies a natural person directly or indirectly (e.g., name, email, location…).</li>
-        <li><strong>Sensitive data:</strong> Includes health/physical or mental condition data, biometric data, etc.</li>
-        <li><strong>User:</strong> Guardian / Center / Trainer / Admin / Sub-admin.</li>
-        <li><strong>Individual:</strong> The child/person for whom sessions and results are recorded in the app.</li>
+        <li><strong>Personal data:</strong> information that identifies a natural person directly or indirectly (name, email, location, etc.).</li>
+        <li><strong>Sensitive data:</strong> includes health/mental condition data and biometric data, etc.</li>
+        <li><strong>User:</strong> guardian / center / trainer / admin / sub-admin.</li>
+        <li><strong>Individual:</strong> the child/person whose sessions and results are recorded in the app.</li>
       </ul>
     </details>
   </div>
 </details>
 
 <details class="policy-sec" id="s3">
-  <summary><span class="title">3) Data we collect</span></summary>
+  <summary><span class="title">3) Data we collect (in detail)</span></summary>
   <div class="sec-body">
     <p><span class="badge"><i></i>User account</span></p>
     <ul>
-      <li><strong>Sign-up / sign-in data:</strong> Email, password (managed via Firebase Auth), and/or email OTP verification.</li>
-      <li><strong>Optional contact data:</strong> Phone number (for SMS verification), country/country code, preferred language.</li>
-      <li><strong>Role & permissions:</strong> Guardian / Center / Trainer / Admin / Sub-admin.</li>
+      <li><strong>Registration/login data:</strong> email address, password (handled via Firebase Auth), and/or email OTP verification.</li>
+      <li><strong>Optional contact data:</strong> phone number (for SMS verification), country/country code, preferred language.</li>
+      <li><strong>Role & permissions:</strong> guardian / center / trainer / admin / sub-admin.</li>
     </ul>
 
-    <p><span class="badge warn"><i></i>Individual profile (child/person)</span></p>
+    <p><span class="badge warn"><i></i>“Individual” profile (child/person)</span></p>
     <ul>
-      <li>First name and last name, gender, date of birth (optional depending on use), notes.</li>
-      <li>Individual profile photo (optional) uploaded to cloud storage.</li>
-      <li>Guardian data inside the individual profile (optional): name / relationship / email.</li>
-      <li>Scheduling data: next session time and reminder before it (when using reminders).</li>
+      <li>First name and last name, gender, date of birth, notes.</li>
+      <li>Guardian data within the individual profile: name/relationship/email (as applicable inside the app).</li>
+      <li>Scheduling data: next session date/time and a reminder lead time (if you use reminders).</li>
     </ul>
 
-    <p><span class="badge bad"><i></i>Sessions and “screening/follow-up” results</span></p>
+    <p><span class="badge bad"><i></i>Sessions & screening/follow-up results</span></p>
     <ul>
-      <li>Session photo (used for on-device analysis, then uploaded <strong>encrypted</strong> to storage).</li>
-      <li>Questionnaire/activity answers stored <strong>encrypted</strong> in the database.</li>
-      <li>Scores/indicators (e.g., photo_score / questionnaire_score / combined_score…)</li>
+      <li>Questionnaire answers are stored in the session document in <strong>encrypted</strong> form, along with encryption metadata.</li>
+      <li>The session photo is encrypted on your device, then uploaded as an <strong>encrypted</strong> file to cloud storage; its reference/path is stored in the session document.</li>
+      <li>Additional photo context/indicators (when available) may also be stored <strong>encrypted</strong>.</li>
+      <li>Session scores/indicators (photo analysis score, questionnaire score, activities-related indicators, etc.) are stored in the session document.</li>
+      <li>Activities are stored as entries in a session subcollection and may include title, description, notes, and daily frequency.</li>
+      <li>Selected therapies within a session are stored as a list in the session document (e.g., ID, names, category, target, notes, and effectiveness rating).</li>
     </ul>
 
-    <p><span class="badge"><i></i>Bookings and communication with centers</span></p>
+    <p><span class="badge"><i></i>Bookings & communications with centers</span></p>
     <ul>
-      <li>Booking request: guardian name, email, message text, preferred time, and final appointment time on approval/reschedule.</li>
-      <li>Request status: pending / approved / rejected / rescheduled and the rejection reason when applicable.</li>
+      <li>Booking request: guardian name, email, message text, preferred time, and the final scheduled time when approved/rescheduled.</li>
+      <li>Request status: pending / approved / rejected / rescheduled, and a rejection reason when applicable.</li>
     </ul>
 
     <p><span class="badge"><i></i>Notifications</span></p>
     <ul>
       <li>Firebase Cloud Messaging (FCM) device tokens to deliver notifications.</li>
-      <li>In-app notification log (title/body/time/deep-link) if enabled.</li>
+      <li>An in-app notification log (title/body/time/deep link) if enabled.</li>
     </ul>
 
-    <p><span class="badge"><i></i>Public center data (Centers Directory)</span></p>
+    <p><span class="badge"><i></i>Public center directory data</span></p>
     <ul>
       <li>Center description, address, working days/hours, phone number, website link, and Google Maps link.</li>
-      <li>This data appears publicly in the “Centers Directory” when the center chooses to publish.</li>
+      <li>This data is visible publicly in the “Centers Directory” when a center chooses to publish.</li>
     </ul>
 
     <details>
       <summary>Do we collect “device data”, “analytics”, or “ads”?</summary>
       <div class="hr"></div>
       <p class="muted">
-        We do not target ads in the app by default, and we do not sell your data. Operating systems/app stores may collect
-        standard technical data (such as device type/OS version) for security and operational purposes.
+        We do not run in-app advertising by default and we do not sell your data.
+        Operating systems/app stores may collect standard technical data (such as device model or OS version)
+        for security and operational purposes.
       </p>
     </details>
   </div>
 </details>
 
 <details class="policy-sec" id="s3a">
-  <summary><span class="title">3-A) Center verification & compliance documents</span></summary>
+  <summary><span class="title">3-A) Center/trainer verification documents</span></summary>
   <div class="sec-body">
     <p>
-      When registering a “Center” account or when re-verification is requested, we may ask the center to upload documents
-      that prove the center’s identity/license for verification and compliance purposes (e.g., license/registration/official documents,
-      depending on the case).
+      When registering a “Center” or “Trainer” account — or when re-verification is requested —
+      we may ask you to upload documents that prove identity/licensing for verification and compliance
+      (e.g., license/registration/official documents depending on the case).
     </p>
 
     <div class="callout">
-      <strong>What may this type of data include?</strong>
+      <strong>What can this data include?</strong>
       <ul class="muted" style="margin:0; padding-left:18px">
-        <li>Images/files of official documents uploaded by the center for verification.</li>
-        <li>Operational metadata related to the document (file name, type, size, upload time, and verification status).</li>
+        <li>Files/images of official documents uploaded for verification.</li>
+        <li>These documents are uploaded in <strong>encrypted</strong> form.</li>
+        <li>We store document metadata in the center profile (e.g., <code>file_name</code>, <code>size_bytes</code>, <code>content_type</code>) plus encryption-related fields.</li>
       </ul>
     </div>
 
     <div class="callout">
-      <strong>Who can access it?</strong>
+      <strong>Who can access them?</strong>
       <p class="muted" style="margin:0">
-        Access is restricted to the center account itself and authorized administrative accounts within the system
-        (such as admin/sub-admin according to permissions) for review and verification decisions.
+        Access is limited to the center/trainer account owner and authorized administrative accounts in the system
+        (e.g., admin/sub-admin within their permissions) for review and verification decisions.
       </p>
     </div>
 
     <p class="muted">
-      We retain verification documents as long as needed for verification or compliance. They may be deleted or replaced after approval,
-      upon re-upload, or upon account deletion, subject to any legal retention obligations (if any).
+      We keep verification documents for as long as needed for verification or compliance.
+      They may be deleted or replaced after approval, after re-upload, or upon account deletion,
+      subject to any legal retention obligations (if applicable).
     </p>
   </div>
 </details>
 
 <details class="policy-sec" id="s4">
-  <summary><span class="title">4) Why do we process your data? (purposes)</span></summary>
+  <summary><span class="title">4) Why we process your data (purposes)</span></summary>
   <div class="sec-body">
     <ul>
-      <li>Create accounts, sign-in, and verification (email/OTP/phone).</li>
-      <li>Manage individual profiles, sessions, results, and track progress over time.</li>
-      <li>Send operational notifications: session reminder, booking status updates, individual sharing, etc.</li>
-      <li>Enable the Centers Directory, bookings, and direct communication.</li>
-      <li>Protect against abuse, investigate crashes, and improve performance.</li>
+      <li>Create accounts, sign in, and verify identity (email/OTP/phone).</li>
+      <li>Manage individuals, sessions, results, and track progress over time.</li>
+      <li>Send operational notifications: session reminders, booking status updates, sharing events, etc.</li>
+      <li>Enable the Centers Directory, bookings, and direct communications.</li>
+      <li>Prevent abuse, investigate crashes, and improve performance.</li>
       <li>Comply with legal/regulatory requirements when necessary.</li>
     </ul>
   </div>
@@ -695,39 +702,39 @@
   <summary><span class="title">5) Legal basis for processing (Jordan)</span></summary>
   <div class="sec-body">
     <p>
-      Under Jordan’s Personal Data Protection Law No. 24 of 2023, processing is primarily based on
-      <strong>prior consent</strong> from the data subject, unless the law allows specific exceptions.
+      Under Jordan’s Personal Data Protection Law No. 24 of 2023, processing is generally based on
+      <strong>prior consent</strong> of the data subject, unless the law provides specific exceptions.
     </p>
     <div class="callout">
       <strong>How we apply this in practice inside the app:</strong>
       <ul class="muted" style="margin:0; padding-left:18px">
-        <li>You provide data voluntarily (create account / add an individual / upload a photo / send a booking request).</li>
-        <li>System permissions (camera/location/notifications) only work after your device-level consent.</li>
-        <li>You can withdraw consent by disabling permissions or requesting deletion (see “Rights”).</li>
+        <li>You provide data voluntarily (create an account / add an individual / upload a photo / submit a booking).</li>
+        <li>System permissions (camera/location/notifications) only work after you grant permission in device settings.</li>
+        <li>You can withdraw consent by disabling permissions or requesting deletion (see the rights section).</li>
       </ul>
     </div>
   </div>
 </details>
 
 <details class="policy-sec" id="s6">
-  <summary><span class="title">6) Sensitive data and children’s data</span></summary>
+  <summary><span class="title">6) Sensitive data & children’s data</span></summary>
   <div class="sec-body">
     <p>
-      The app processes data that may be considered “sensitive” because it relates to health/mental condition and may involve
-      biometric data (such as a facial image used for on-device analysis).
+      The app may handle data that can be considered “sensitive” because it relates to health/mental condition
+      or may include biometric data (such as a face photo for on-device analysis).
     </p>
     <p class="muted">
-      Use of the app to add a child/minor’s data should be done by a legal guardian/parent or with their consent.
+      Using the app to add a child/minor’s data should be done by a parent/legal guardian or with their consent.
       We do not aim to collect data directly from children without guardian oversight.
     </p>
 
     <details open>
-      <summary>Our commitments regarding children / those without legal capacity</summary>
+      <summary>Our commitments regarding children / individuals without legal capacity</summary>
       <div class="hr"></div>
       <ul>
-        <li>We assume the guardian is the one creating the profile and consenting to entering the child’s data in the app.</li>
-        <li>We restrict sharing of the child’s profile and results to linked parties in the app (guardian/center/trainer) under clear permissions.</li>
-        <li>The guardian can request access/edit/delete at any time.</li>
+        <li>We assume the guardian/legal representative creates the profile and consents to entering the child’s data.</li>
+        <li>We restrict access to the child’s profile and results to related parties in the app (guardian/center/trainer) based on clear permissions.</li>
+        <li>The guardian can request access, correction, or deletion at any time.</li>
       </ul>
     </details>
   </div>
@@ -738,115 +745,116 @@
   <div class="sec-body">
     <p>
       Some content in Infinite Aura is highly sensitive (session photo and questionnaire answers).
-      Therefore, we apply <strong>End-to-End Encryption (E2EE)</strong> to these specific parts:
+      Therefore, we apply <strong>End-to-End Encryption (E2EE)</strong> specifically for these parts:
     </p>
 
     <div class="callout">
       <strong>How encryption works in the app (clear technical summary):</strong>
       <ul class="muted" style="margin:0; padding-left:18px">
         <li>A <strong>unique data key per session</strong> is generated (32 bytes).</li>
-        <li>We encrypt “questionnaire answers” and the “session photo” on your device before upload, using AES-GCM.</li>
-        <li>The session key is “wrapped” per authorized recipient (guardian/trainer/center…) and stored in <code>session.e2ee.wrapped_keys</code>.</li>
-        <li>If a recipient does not yet have keys available, they are listed in <code>pending_uids</code> to complete wrapping later.</li>
+        <li>Questionnaire answers are encrypted on your device and stored inside the session document as encrypted payload.</li>
+        <li>The session photo is encrypted on your device, uploaded as an encrypted file to cloud storage, and its reference/path is stored in the session document.</li>
+        <li>Encryption metadata is stored in the session document to support authorized recipients (e.g., encrypted key material per allowed recipient), and to handle cases where a user’s keys are not yet ready.</li>
+        <li>Photo context/indicators (if used) may also be encrypted and stored similarly.</li>
       </ul>
     </div>
 
     <p class="muted">
-      This design means cloud storage and the database keep <strong>encrypted data</strong>, and decryption happens on devices
-      that hold the correct keys and within the app’s role-based permissions.
+      This design means the cloud database/storage contains <strong>encrypted data</strong>, and decryption happens only on devices
+      that possess the appropriate keys and have the required permissions inside the app.
     </p>
 
     <details>
-      <summary>Do we store anything related to keys?</summary>
+      <summary>Do we store anything related to encryption keys?</summary>
       <div class="hr"></div>
       <p class="muted">
-        To ensure continued access to encrypted data across devices (depending on account settings), the system keeps <strong>encrypted</strong>
-        materials/backups related to encryption keys within the user account. This data is only used to enable encryption features in the app
-        (such as recovery/sync) under access controls and permissions.
+        To support access to encrypted data across devices (depending on account settings), the system may store encrypted materials/backups
+        related to encryption keys. These are used only to enable encryption features (such as recovery/sync) and are protected by access controls.
       </p>
     </details>
 
     <details>
-      <summary>What about the child’s “face photo”? Do we store it?</summary>
+      <summary>What about the child’s face photo — do you store it?</summary>
       <div class="hr"></div>
       <p class="muted">
-        The app analyzes the image on the device to extract indicators (such as smile/face direction) and convert them into a “score”.
-        Then — if you choose to save the session — the image is uploaded as part of the session data <strong>encrypted</strong> (not public).
+        The app analyzes the photo on-device to extract indicators (e.g., smile/face direction) and convert them into a “score”.
+        If you choose to save the session, the photo is uploaded as part of the session data in <strong>encrypted</strong> form (not public).
       </p>
     </details>
 
     <p>
-      <span class="badge ok"><i></i>Additional security measures</span>
+      <span class="badge ok"><i></i>Additional safeguards</span>
       <span class="badge"><i></i>Role-based access controls</span>
-      <span class="badge"><i></i>Access rules (Firestore/Storage Rules)</span>
+      <span class="badge"><i></i>Access rules (Firestore/Storage)</span>
     </p>
   </div>
 </details>
 
 <details class="policy-sec" id="s8">
-  <summary><span class="title">8) Data sharing & who can access it?</span></summary>
+  <summary><span class="title">8) Data sharing & who can access?</span></summary>
   <div class="sec-body">
-    <p>The app has multiple roles. Access depends on role and linking/sharing:</p>
+    <p>The app includes multiple roles. Access is controlled by role and linking/sharing:</p>
     <ul>
-      <li><strong>Guardian:</strong> Manages linked individuals and submits booking requests to centers.</li>
-      <li><strong>Center:</strong> Manages center individuals and their sessions, receives booking requests, and approves/rejects/reschedules.</li>
-      <li><strong>Trainer:</strong> Accesses linked individuals within scope and runs sessions based on permissions.</li>
-      <li><strong>Admin/Sub-admin:</strong> Administrative permissions (with constraints such as country limitation for sub-admin, per the app).</li>
+      <li><strong>Guardian:</strong> manages their linked individuals and sends booking requests to centers.</li>
+      <li><strong>Center:</strong> manages center individuals and sessions; receives booking requests and can approve/reject/reschedule.</li>
+      <li><strong>Trainer:</strong> accesses assigned individuals within their scope and conducts sessions as permitted.</li>
+      <li><strong>Admin/Sub-admin:</strong> administrative permissions (with restrictions such as country scope for sub-admins).</li>
     </ul>
 
     <div class="callout">
-      <strong>When do we share your data with a third party?</strong>
+      <strong>When do we share data with a third party?</strong>
       <p class="muted" style="margin:0">
-        Generally, we do not share your data outside the app ecosystem except to provide the service (hosting/notifications),
-        when you request it (e.g., sharing a profile with a specific center), or when legally required.
+        We generally do not share your data outside the app ecosystem unless needed to provide the service
+        (hosting/notifications), or if you request it (e.g., sharing a profile with a specific center),
+        or if required by law.
       </p>
     </div>
   </div>
 </details>
 
 <details class="policy-sec" id="s8a">
-  <summary><span class="title">8-A) Service providers (processors) & data sharing</span></summary>
+  <summary><span class="title">8-A) Service providers (processors) & who we share with</span></summary>
   <div class="sec-body">
     <p>
-      To provide and operate the app safely, we use service providers (processors) that process limited data on our behalf,
-      under our instructions and for operational purposes only.
+      To deliver the service and operate the app securely, we use service providers (processors) that process
+      certain data on our behalf and under our instructions for operational purposes only.
     </p>
 
     <div class="callout">
-      <strong>Service providers used:</strong>
+      <strong>Service providers we use:</strong>
       <ul class="muted" style="margin:0; padding-left:18px">
-        <li>Google/Firebase services (such as authentication, database, cloud storage, notifications via FCM, and server functions when needed).</li>
+        <li>Google/Firebase services (e.g., authentication, database, cloud storage, notifications via FCM, and server functions when needed).</li>
       </ul>
     </div>
 
     <p class="muted">
-      We do not sell your data. Data sharing occurs only to provide the service, based on your request inside the app (e.g., sharing with a center),
-      or when legally required.
+      We do not sell your data. Sharing occurs only to provide the service, based on your in-app actions (e.g., sharing with a center),
+      or to meet legal obligations.
     </p>
   </div>
 </details>
 
 <details class="policy-sec" id="s9">
-  <summary><span class="title">9) Notifications, FCM, and communications</span></summary>
+  <summary><span class="title">9) Notifications, FCM & communications</span></summary>
   <div class="sec-body">
     <p>
-      To send notifications (such as session reminders or booking status updates), we use Firebase Cloud Messaging (FCM).
-      This requires storing a “device token” linked to your account in the database.
+      To send notifications (e.g., session reminders or booking status updates) we use Firebase Cloud Messaging (FCM).
+      This requires storing a device token associated with your account in the database.
     </p>
     <p class="muted">
-      We keep an in-app notification log (title/body/time/deep-link) to show notifications later inside your account.
+      We may keep an in-app notification log (title/body/time/deep link) so you can view notifications later in your account.
     </p>
     <p class="muted">
-      Some notifications may include operational data needed to open the correct screen in the app (such as a booking request ID or session ID),
-      and we do not use notifications for advertising or ad tracking.
+      Some notifications include the operational data needed to open the correct screen in the app (e.g., a booking request ID or session ID).
+      We do not use notifications for ads or ad-tracking.
     </p>
 
     <details>
       <summary>How do you stop notifications?</summary>
       <div class="hr"></div>
       <ul>
-        <li>From your device settings: disable app notifications.</li>
-        <li>Inside the app: it may request re-binding the token after system settings change.</li>
+        <li>From device settings: disable the app’s notifications.</li>
+        <li>From inside the app: you may need to re-bind the token after changing system settings.</li>
       </ul>
     </details>
   </div>
@@ -856,14 +864,14 @@
   <summary><span class="title">10) Location & Google Maps</span></summary>
   <div class="sec-body">
     <p>
-      The location option is used — if the center chooses — to automatically fill a Google Maps link in the center’s public page.
-      If you grant permission, we obtain coordinates and convert them into a Maps link.
+      Location is used — if the center chooses — to automatically generate a Google Maps link for the center’s public page.
+      If you grant permission, the app may read coordinates and convert them into a Maps link.
     </p>
     <div class="callout">
       <strong>Important:</strong>
       <p class="muted" style="margin:0">
-        Publishing a Google Maps link in the center’s public page may reveal coordinates within the link if the center publishes it publicly.
-        You can leave this field empty or provide a general link that does not include precise coordinates.
+        Sharing a Google Maps link on a public center page can expose precise coordinates if the link includes them.
+        You can leave this field empty or provide a general link that does not reveal exact coordinates.
       </p>
     </div>
   </div>
@@ -873,24 +881,24 @@
   <summary><span class="title">11) Data retention & deletion</span></summary>
   <div class="sec-body">
     <ul>
-      <li><strong>User account:</strong> Kept as long as the account remains active or until you request deletion.</li>
-      <li><strong>Individuals and sessions:</strong> Kept as long as needed to track progress or until you request deletion.</li>
-      <li><strong>Bookings:</strong> Kept for operational record purposes, then may be deleted/archived later (per app/admin settings).</li>
-      <li><strong>FCM tokens:</strong> May be removed on logout/device change, or upon your request.</li>
+      <li><strong>User account:</strong> remains while your account is active or until you request deletion.</li>
+      <li><strong>Individuals & sessions:</strong> remain while needed for progress tracking or until you request deletion.</li>
+      <li><strong>Bookings:</strong> retained for operational history and may later be deleted/archived (depending on app/admin settings).</li>
+      <li><strong>Notification permissions/tokens:</strong> may be removed on logout, device change, or upon request.</li>
     </ul>
 
     <details>
-      <summary>Final deletion: what is deleted immediately vs. what may take time?</summary>
+      <summary>Final deletion: what is removed immediately vs. what may take time?</summary>
       <div class="hr"></div>
       <p class="muted">
-        When you request deletion of an account or specific data, we work to delete it from the database and stored files within system capabilities.
-        Some records may take time for complete removal (e.g., stored files or technical backups, if any) or we may retain minimal records for compliance
-        or to prevent abuse if legally required.
+        When you request deletion of an account or specific data, we work to remove it from the database and stored files within system limits.
+        Some records may take time to be fully removed (e.g., stored files or technical backups, if any),
+        or we may retain minimal operational records to comply with law or to prevent abuse where legally required.
       </p>
       <ul class="muted">
-        <li><strong>Account deletion:</strong> Includes disabling/deleting the account data per system procedures.</li>
-        <li><strong>Profile/session deletion:</strong> Includes deleting related records where possible, and may include removing related files from storage.</li>
-        <li><strong>Exceptions:</strong> We may retain a minimal set of records when there is a legal obligation or legitimate security/operational reason.</li>
+        <li><strong>Account deletion:</strong> includes disabling/deleting account-related data according to system procedures.</li>
+        <li><strong>Deleting an individual/session:</strong> includes removing related records as much as possible, and may include deleting related storage files.</li>
+        <li><strong>Exceptions:</strong> minimal records may be retained when required by law or for legitimate security/operational reasons.</li>
       </ul>
     </details>
   </div>
@@ -900,32 +908,33 @@
   <summary><span class="title">12) Your rights under Jordanian law</span></summary>
   <div class="sec-body">
     <p>
-      Summaries of Jordanian law indicate data subjects may have rights such as: access, withdraw consent, correct/update data,
-      request deletion (“right to be forgotten”), object to processing/profiling, obtain a copy/transfer, and report a data breach.
+      Commonly cited rights under Jordan’s data protection framework include: access, withdrawal of consent,
+      correction/updates, deletion (“right to be forgotten”), objection to processing/profiling, portability (requesting a copy),
+      and reporting a data breach.
     </p>
     <div class="callout">
-      <strong>How to exercise your rights in Infinite Aura:</strong>
+      <strong>How to exercise your rights within Infinite Aura:</strong>
       <ol class="muted" style="margin:0; padding-left:18px">
-        <li>Email us at: <strong>app.asd.cure@gmail.com</strong> with subject: “Data Rights Request — Infinite Aura”.</li>
-        <li>State the request type: access / edit / delete / transfer / withdraw consent…</li>
-        <li>Include proof of account ownership (e.g., account email or registered phone number) to protect your data.</li>
-        <li>We will respond within a reasonable time depending on the request size/complexity and as required by law.</li>
+        <li>Email: <strong>app.asd.cure@gmail.com</strong> with subject: “Data Rights Request — Infinite Aura”.</li>
+        <li>Specify the request type: access / correction / deletion / portability / withdraw consent, etc.</li>
+        <li>Provide proof of account ownership (e.g., account email or registered phone) to protect your data.</li>
+        <li>We will respond within a reasonable time depending on request size/complexity and in line with applicable law.</li>
       </ol>
     </div>
   </div>
 </details>
 
 <details class="policy-sec" id="s13">
-  <summary><span class="title">13) International data transfers (outside Jordan)</span></summary>
+  <summary><span class="title">13) Transfers outside Jordan</span></summary>
   <div class="sec-body">
     <p>App data is hosted using cloud services (Firebase/Google Cloud).</p>
     <details>
       <summary>What we do to reduce transfer risks</summary>
       <div class="hr"></div>
       <ul>
-        <li>We use the minimum amount of data necessary to provide the service.</li>
-        <li>We apply end-to-end encryption for sensitive session content so it remains unreadable even when hosted.</li>
-        <li>We monitor Jordan’s regulatory updates (such as Personal Data Protection Unit regulations).</li>
+        <li>We use the minimum data necessary to provide the service.</li>
+        <li>We apply E2EE for sensitive session content so it remains unreadable even when hosted.</li>
+        <li>We monitor updates to the Jordanian regulatory framework (including any guidance from the data protection unit/authority).</li>
       </ul>
     </details>
   </div>
@@ -935,18 +944,18 @@
   <summary><span class="title">13-A) Users outside Jordan (international scope)</span></summary>
   <div class="sec-body">
     <p>
-      We are a data controller based in the Hashemite Kingdom of Jordan, and we comply with Jordan’s Personal Data Protection Law.
-      Depending on your place of residence, additional privacy laws may also apply (such as EU laws or other local laws).
+      We are a data controller based in the Hashemite Kingdom of Jordan, so we primarily follow Jordan’s Personal Data Protection Law.
+      Depending on where you reside, additional privacy laws may also apply (e.g., EU requirements or other local laws).
     </p>
     <p class="muted">
-      If mandatory requirements apply in your jurisdiction regarding privacy rights or processing, we will address them as required
-      and as practically possible given the nature of the service.
+      If your jurisdiction imposes mandatory requirements regarding privacy rights or processing,
+      we will aim to handle them as required to the extent reasonably possible given the nature of the service.
     </p>
   </div>
 </details>
 
 <details class="policy-sec" id="s14">
-  <summary><span class="title">14) How to contact us (complaints & requests)</span></summary>
+  <summary><span class="title">14) Contact us: requests & complaints</span></summary>
   <div class="sec-body">
     <div class="callout">
       <strong>Official contact channels:</strong>
@@ -962,8 +971,8 @@
     <div class="callout">
       <strong>Data/account deletion requests:</strong>
       <p class="muted" style="margin:0">
-        To request deletion of an account or specific data, email us at <strong>app.asd.cure@gmail.com</strong> with subject:
-        <strong>Data Deletion Request — Infinite Aura</strong>, and include your account email/registered phone number for verification.
+        To request account deletion or deletion of specific data, email <strong>app.asd.cure@gmail.com</strong> with subject:
+        <strong>Data Deletion Request — Infinite Aura</strong>, and include your account email/registered phone for verification.
       </p>
     </div>
   </div>
@@ -973,8 +982,8 @@
   <summary><span class="title">15) Policy changes</span></summary>
   <div class="sec-body">
     <p>
-      We may update this policy when we add new features (such as analytics, external integrations, or legal changes).
-      When we update, we will change the “Last updated” date at the top of the page, and we may send an in-app notice when necessary.
+      We may update this policy when we add new features (such as analytics, third-party integrations, or legal changes).
+      When we update it, we will change the “Last updated” date at the top, and we may send an in-app notice when appropriate.
     </p>
   </div>
 </details>
@@ -988,8 +997,10 @@
     <div class="footer">
       <strong>Appendix (brief technical transparency):</strong>
       <p class="muted" style="margin-top:8px">
-        This policy was written to match how Infinite Aura operates (end-to-end encryption for sessions, storage paths, and FCM tokens),
-        and to align with reliable summaries of Jordan’s Personal Data Protection Law No. 24 of 2023 (consent, rights, cross-border transfers).
+        This policy is designed to match how Infinite Aura operates as described in the project documentation
+        (end-to-end encryption for sensitive session content, storage references/paths, and FCM tokens),
+        and to align with reliable summaries of Jordan’s Personal Data Protection Law No. 24 of 2023
+        (consent, rights, and transfers outside Jordan).
       </p>
       <p class="muted" style="margin:0">
         © <span id="year"></span> <strong>Infinite Aura</strong>. All rights reserved.
@@ -1004,13 +1015,13 @@
   // Policy sections only (excluding mobile TOC)
   const policyDetails = Array.from(document.querySelectorAll("details.policy-sec"));
 
-  // Open/close all sections (policy only)
+  // Open/close all (policy only)
   function toggleAll(open){
     policyDetails.forEach(d => d.open = !!open);
   }
 
-  // Accordion: opening one closes the others
-  let allowMultipleOpen = false; // temporarily changed when opening/closing all
+  // Accordion: open one closes the rest
+  let allowMultipleOpen = false; // temporarily true for open/close all
   policyDetails.forEach(d => {
     d.addEventListener("toggle", () => {
       if (!d.open) return;
@@ -1021,7 +1032,7 @@
     });
   });
 
-  // When clicking "Open all", temporarily disable accordion behavior
+  // When clicking "Open all", pause accordion behavior briefly
   const _toggleAll = toggleAll;
   toggleAll = function(open){
     allowMultipleOpen = true;
@@ -1029,7 +1040,7 @@
     setTimeout(() => { allowMultipleOpen = false; }, 0);
   };
 
-  // Highlight active TOC link
+  // Highlight active link in TOC
   const tocLinksDesktop = Array.from(document.querySelectorAll("#toc a"));
   const tocLinksMobile = Array.from(document.querySelectorAll("#tocMobile a"));
   const allLinks = [...tocLinksDesktop, ...tocLinksMobile];
@@ -1043,7 +1054,7 @@
     tocLinksMobile.forEach(x => { if(x.getAttribute("href")==="#" + id) x.classList.add("active"); });
   }
 
-  // If a TOC link is clicked: open the section before scrolling
+  // If TOC link clicked: open the section before scrolling
   allLinks.forEach(a => {
     a.addEventListener("click", () => {
       const href = a.getAttribute("href");
@@ -1056,7 +1067,7 @@
     });
   });
 
-  // Observer on details instead of section
+  // Observe details elements for active state
   const observer = new IntersectionObserver((entries)=>{
     entries.forEach(e=>{
       if(!e.isIntersecting) return;
@@ -1066,7 +1077,7 @@
 
   policyDetails.forEach(d => observer.observe(d));
 
-  // Close mobile TOC after click
+  // Auto-close mobile TOC after clicking
   document.querySelectorAll("#tocMobile a").forEach(a=>{
     a.addEventListener("click", ()=>{
       const details = document.querySelector("details.tocMobile");
